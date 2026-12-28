@@ -1,4 +1,5 @@
 import photos from './photo-catalog.json' with { type: 'json' };
+import dishPhotos from './dish-photos.json' with { type: 'json' };
 
 // Typical portions, not restaurant recipes. Ranges deliberately account for
 // variation in portion size, oil, dairy and sugar. No lab-tested claims.
@@ -61,7 +62,7 @@ const photoRules = [
 const additions = [
   [/ghee/i,'ghee',45], [/butter/i,'butter',40], [/cheese/i,'cheese',70], [/paneer/i,'paneer',80], [/mushroom/i,'mushrooms',15], [/gobi/i,'cauliflower',15], [/podi/i,'lentil spice powder',35], [/onion/i,'onion',10], [/tomato/i,'tomato',10], [/garlic/i,'garlic',5], [/coriander/i,'coriander',0], [/palak/i,'spinach',10], [/schezwan/i,'Schezwan sauce',30], [/masala dosa/i,'spiced potato filling',100], [/mysore/i,'red chutney',30], [/chocolate/i,'cocoa',20], [/strawberry/i,'strawberries',15], [/mango/i,'mango',30], [/banana/i,'banana',50], [/pista/i,'pistachios',35], [/badam/i,'almonds',40], [/dry fruit/i,'mixed nuts and dried fruit',60], [/rose/i,'rose syrup',30], [/kesar/i,'saffron',0], [/vanilla/i,'vanilla',0], [/cardamom/i,'cardamom',0], [/ginger|sukku/i,'ginger',0], [/mint/i,'mint',0], [/lemon|lime/i,'lime or lemon',0], [/coconut/i,'coconut',30], [/sweet corn/i,'sweet corn',20], [/baby corn/i,'baby corn',15]
 ];
-export function enrichDish(dish) {
+export function enrichDish(dish, useOverrides = true) {
   const name = dish.name;
   const profile = profiles.find(([re]) => re.test(name));
   if (!profile) throw new Error(`Missing dish profile: ${name}`);
@@ -92,7 +93,7 @@ export function enrichDish(dish) {
   if(/oreo|cookies/i.test(name))ingredients.push('chocolate sandwich cookies');
   const exact = Object.keys(photos).find(key => key.toLowerCase() === name.toLowerCase());
   const match = photoRules.find(([re,key])=>re.test(name)&&photos[key]);
-  const candidates = [photos[exact], photos[match?.[1]], photos[subject]];
+  const candidates = [useOverrides ? dishPhotos[name] : null, photos[exact], photos[match?.[1]], photos[subject]];
   const photo = candidates.find(p => p && !/chicken|mutton|beef|pork|fish/i.test(p.photoSubject));
   if(!photo) throw new Error(`Missing photo family: ${subject} (${name})`);
   return {...dish,...photo,serving,calories:`${Math.max(0,Math.round(calories*.75/10)*10)}–${Math.round(calories*1.25/10)*10}`,ingredients:[...new Set(ingredients)],nutrition:'Estimated calories for a typical recipe and portion, not measured restaurant nutrition. Ingredients are typical and may differ. Ask the restaurant about allergens and dietary requirements.',photoCaption:`Public photo: ${photo.photoSubject}. The exact preparation and toppings may differ.`};

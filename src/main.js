@@ -1,6 +1,7 @@
 import './style.css';
 import './menu.css';
 import './menu-polish.css';
+import './redesign.css';
 import { menu } from './menu.js';
 import { enrichDish } from './dish-details.js';
 import photoCatalog from './photo-catalog.json';
@@ -9,7 +10,9 @@ const photoUrl = path => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 const tabs = document.querySelector('.menu-tabs');
 const panel = document.querySelector('#menu-panel');
 panel.hidden = true;
-const categorySubjects = ['Breakfast platter', 'Thali', 'Shahi paneer', 'Indian filter coffee', 'Falooda'];
+const categorySubjects = ['Breakfast platter', 'Thali', 'Paneer makhani', 'Masala chai', 'Black Forest gateau'];
+const gallerySubjects = ['Avial', 'Masala dosa', 'Kulfi'];
+const categoryDescriptions = ['Crisp dosas, soft idlis & morning favourites', 'A comforting meal, your way', 'Good food. Better company.', 'Freshly brewed & freshly squeezed', 'A little sweetness to finish'];
 tabs.setAttribute('aria-label', 'Meal sections');
 const details = document.createElement('dialog');
 details.className = 'dish-dialog';
@@ -41,7 +44,12 @@ const summary = document.createElement('p');
 summary.className = 'menu-results';
 summary.setAttribute('aria-live', 'polite');
 panel.prepend(filters, summary);
+const panelHeader=document.createElement('div');panelHeader.className='menu-panel-header';
+const panelTitle=document.createElement('h3');
+const closeMenu=document.createElement('button');closeMenu.className='close-menu';closeMenu.textContent='Close menu ×';
+panelHeader.append(panelTitle,closeMenu);panel.prepend(panelHeader);
 let active = -1;
+closeMenu.onclick=()=>{panel.hidden=true;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected','false'));tabs.querySelectorAll('button')[active]?.focus();};
 function selectGroup(index) {
   const group = menu[active].groups[index];
   filters.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === index)));
@@ -64,6 +72,7 @@ function selectGroup(index) {
 }
 function selectCategory(index, focus = false) {
   active = index;
+  panelTitle.textContent = menu[index].name;
   panel.hidden = false;
   tabs.querySelectorAll('button').forEach((b, i) => { b.setAttribute('aria-selected', String(i === index)); b.tabIndex = i === index ? 0 : -1; if (focus && i === index) b.focus(); });
   panel.setAttribute('aria-labelledby', `category-${index}`);
@@ -80,7 +89,7 @@ menu.forEach((category, index) => {
     const photograph = photoCatalog[categorySubjects[index]] || photoCatalog[index === 0 ? 'Masala dosa' : 'Thali'];
     b.className = 'meal-photo-card';
     if(index > 2) b.classList.add('secondary-meal-card');
-    b.innerHTML = `<img src="${photoUrl(photograph.photo)}" alt="${photograph.photoSubject}" loading="lazy"><span class="meal-card-label">${category.name}</span><span class="meal-card-prompt">Click for ${label.toLowerCase()} menu ↗</span>`;
+    b.innerHTML = `<img src="${photoUrl(photograph.photo)}" alt="${photograph.photoSubject}" loading="lazy"><span class="meal-card-number" aria-hidden="true">0${index+1}</span><span class="meal-card-label">${category.name}</span><span class="meal-card-description">${categoryDescriptions[index]}</span><span class="meal-card-prompt">Click for ${label.toLowerCase()} menu ↗</span>`;
   } else { b.className = 'extra-category'; }
   b.onclick = () => selectCategory(index);
   b.onkeydown = event => {
@@ -119,15 +128,17 @@ search.oninput = () => renderFullMenu(search.value);
 const menuHelp = document.createElement('p');menuHelp.className='menu-note';menuHelp.textContent='Right-click a dish, or tap Ingredients & nutrition, for estimated calories and typical ingredients. Public photographs show the dish or its family; preparation may vary.';panel.insertBefore(menuHelp,filters);
 const creditsDialog=document.createElement('dialog');creditsDialog.className='credits-dialog';creditsDialog.setAttribute('aria-label','Menu photo credits');creditsDialog.innerHTML='<div class="dialog-head"><h2>Photo credits</h2><button class="close-dialog" aria-label="Close photo credits">×</button></div><p>Public photographs, resized and cropped to fit. Preparation may vary from our menu.</p>';
 const usedPhotos=new Map();
-menu.forEach(c=>c.groups.forEach(g=>g.dishes.forEach(d=>{const p=enrichDish(d);usedPhotos.set(p.photo,p);})));categorySubjects.forEach(key=>{const p=photoCatalog[key];if(p)usedPhotos.set(p.photo,p);});
+menu.forEach(c=>c.groups.forEach(g=>g.dishes.forEach(d=>{const p=enrichDish(d);usedPhotos.set(p.photo,p);})));[...categorySubjects,...gallerySubjects].forEach(key=>{const p=photoCatalog[key];if(p)usedPhotos.set(p.photo,p);});
 usedPhotos.forEach(p=>{const paragraph=document.createElement('p');paragraph.className='photo-credit';const link=document.createElement('a');link.href=p.photoSource;link.target='_blank';link.rel='noopener noreferrer';link.textContent=p.photoSubject;paragraph.append(link,document.createTextNode(` — ${p.photoAuthor} · ${p.photoLicense}. `));if(p.photoLicenseUrl){const license=document.createElement('a');license.href=p.photoLicenseUrl;license.textContent='License';license.target='_blank';license.rel='noopener noreferrer';paragraph.append(license);}creditsDialog.append(paragraph);});
 document.body.append(creditsDialog);const creditsButton=document.createElement('button');creditsButton.className='text-link photo-credits-button';creditsButton.textContent='Photo credits';creditsButton.onclick=()=>creditsDialog.showModal();document.querySelector('.menu-bottom').append(creditsButton);
 document.querySelector('.flavour-strip span:nth-of-type(3)').textContent = 'Chinese favourites';
-const gallery = document.querySelectorAll('.gallery-item')[1];
-gallery.setAttribute('aria-label','Enlarge photo of dosa');
-gallery.querySelector('img').src = 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80';
-gallery.querySelector('img').alt = 'South Indian dosa';
-gallery.querySelector('span').innerHTML = 'Crisp, golden comfort <b>↗</b>';
+document.querySelectorAll('.gallery-item').forEach((gallery,index)=>{
+  const photograph=photoCatalog[gallerySubjects[index]];
+  gallery.setAttribute('aria-label',`Enlarge photo of ${photograph.photoSubject}`);
+  gallery.querySelector('img').src=photoUrl(photograph.photo);
+  gallery.querySelector('img').alt=photograph.photoSubject;
+  gallery.querySelector('span').innerHTML=`${['Tradition on a plate','Crisp, golden comfort','A sweet little finish'][index]} <b>↗</b>`;
+});
 const photoDialog = document.querySelector('.photo-dialog');
 document.querySelectorAll('.gallery-item').forEach(b => b.onclick = () => { const source = b.querySelector('img'); const target = photoDialog.querySelector('img'); target.src=source.src; target.alt=source.alt; photoDialog.querySelector('p').textContent='Illustrative food photography · New Sri Balaji Bhavan';photoDialog.showModal(); });
 document.querySelectorAll('dialog').forEach(d => {d.querySelector('.close-dialog').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});});
