@@ -1,0 +1,893 @@
+{
+  "Dosa (food)": {
+    "photo": "/menu-photos/dosa-food-.jpg",
+    "photoSubject": "Dosa (food)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dosa_at_Sri_Ganesha_Restauran,_Bangkok_(44570742744).jpg",
+    "photoAuthor": "Vee Satayamas from Bangkok, Thailand",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Dosa at Sri Ganesha Restauran, Bangkok (44570742744).jpg"
+  },
+  "Rava dosa": {
+    "photo": "/menu-photos/dosa-food-.jpg",
+    "photoSubject": "Dosa (food)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dosa_at_Sri_Ganesha_Restauran,_Bangkok_(44570742744).jpg",
+    "photoAuthor": "Vee Satayamas from Bangkok, Thailand",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Dosa at Sri Ganesha Restauran, Bangkok (44570742744).jpg"
+  },
+  "Idli": {
+    "photo": "/menu-photos/idli.jpg",
+    "photoSubject": "Idli",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG",
+    "photoAuthor": "Soumya dey at English Wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "photoFile": "File:Idli Sambar.JPG"
+  },
+  "Upma": {
+    "photo": "/menu-photos/upma.jpg",
+    "photoSubject": "Upma",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:A_photo_of_Upma.jpg",
+    "photoAuthor": "Thamizhpparithi Maari",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:A photo of Upma.jpg"
+  },
+  "Dahi vada": {
+    "photo": "/menu-photos/dahi-vada.png",
+    "photoSubject": "Dahi vada",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dahi_bhalla_or_dahi_wada_or_dahi_bada.PNG",
+    "photoAuthor": "Akshay Sanjay Agrawal",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Dahi bhalla or dahi wada or dahi bada.PNG"
+  },
+  "Puri (food)": {
+    "photo": "/menu-photos/puri-food-.jpg",
+    "photoSubject": "Puri (food)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fluffy_Poori_(cropped).JPG",
+    "photoAuthor": "Vidyascooking",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Fluffy Poori (cropped).JPG"
+  },
+  "Pongal (dish)": {
+    "photo": "/menu-photos/pongal-dish-.jpg",
+    "photoSubject": "Pongal (dish)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ven_pongal_with_sambar_and_chutney.jpg",
+    "photoAuthor": "Shafana jasmine",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Ven pongal with sambar and chutney.jpg"
+  },
+  "Uttapam": {
+    "photo": "/menu-photos/uttapam.jpg",
+    "photoSubject": "Uttapam",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mini_Uttappam.jpg",
+    "photoAuthor": "Ramesh NG",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Mini Uttappam.jpg"
+  },
+  "Rava idli": {
+    "photo": "/menu-photos/rava-idli.jpg",
+    "photoSubject": "Rava idli",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Rava_Idli_(6005561226).jpg",
+    "photoAuthor": "Upendra Kanda",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Rava Idli (6005561226).jpg"
+  },
+  "Masala dosa": {
+    "photo": "/menu-photos/masala-dosa.jpg",
+    "photoSubject": "Masala dosa",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg",
+    "photoAuthor": "Yakshitha",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Masala Dosa 2023.jpg"
+  },
+  "Vada (food)": {
+    "photo": "/menu-photos/vada-food-.jpg",
+    "photoSubject": "Vada (food)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Medu_Vadas.JPG",
+    "photoAuthor": "Mdsmds0",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Medu Vadas.JPG"
+  },
+  "Medu vada": {
+    "photo": "/menu-photos/medu-vada.jpg",
+    "photoSubject": "Medu vada",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Medu_Vada.JPG",
+    "photoAuthor": "Lubnakarim06",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Medu Vada.JPG"
+  },
+  "Chapati": {
+    "photo": "/menu-photos/chapati.jpg",
+    "photoSubject": "Chapati",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:2_Chapati_warm_and_ready_to_be_eaten.jpg",
+    "photoAuthor": "KittyKaht from Hong Kong, Hong Kong",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:2 Chapati warm and ready to be eaten.jpg"
+  },
+  "Thali": {
+    "photo": "/menu-photos/thali.jpg",
+    "photoSubject": "Thali",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vegetarian_Curry.jpeg",
+    "photoAuthor": "GracinhaMarco Abundo",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Vegetarian Curry.jpeg"
+  },
+  "Curd rice": {
+    "photo": "/menu-photos/curd-rice.jpg",
+    "photoSubject": "Curd rice",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Curd_Rice.jpg",
+    "photoAuthor": "Sudharshan Shanmugasundaram",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Curd Rice.jpg"
+  },
+  "Idiyappam": {
+    "photo": "/menu-photos/idiyappam.jpg",
+    "photoSubject": "Idiyappam",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Idiyappam_with_Egg_Masala_Curry.jpg",
+    "photoAuthor": "Viewfinder18",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Idiyappam with Egg Masala Curry.jpg"
+  },
+  "Appam": {
+    "photo": "/menu-photos/appam.jpg",
+    "photoSubject": "Appam",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Appam_-_%E0%AE%85%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%AE%E0%AF%8D.jpg",
+    "photoAuthor": "VinPrasad",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Appam - அப்பம்.jpg"
+  },
+  "Pulihora": {
+    "photo": "/menu-photos/pulihora.jpg",
+    "photoSubject": "Pulihora",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Pulihara.JPG",
+    "photoAuthor": "KALX999",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Pulihara.JPG"
+  },
+  "Kottu": {
+    "photo": "/menu-photos/kottu.jpg",
+    "photoSubject": "Kottu",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chicken_Kottu.jpg",
+    "photoAuthor": "Dan arndt",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Chicken Kottu.jpg"
+  },
+  "Chitranna": {
+    "photo": "/menu-photos/chitranna.jpg",
+    "photoSubject": "Chitranna",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chitranna_and_Payasa.jpg",
+    "photoAuthor": "Radhikapavan",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Chitranna and Payasa.jpg"
+  },
+  "Lemon rice": {
+    "photo": "/menu-photos/chitranna.jpg",
+    "photoSubject": "Chitranna",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chitranna_and_Payasa.jpg",
+    "photoAuthor": "Radhikapavan",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Chitranna and Payasa.jpg"
+  },
+  "Coconut rice": {
+    "photo": "/menu-photos/verified-coconut-rice.jpg",
+    "photoSubject": "Coconut rice",
+    "photoFile": "File:Coconut rice.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Coconut_rice.jpg",
+    "photoAuthor": "Jsn.2k11",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "South Indian parotta": {
+    "photo": "/menu-photos/south-indian-parotta.jpg",
+    "photoSubject": "South Indian parotta",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Malabar_Porotta_(cropped).jpg",
+    "photoAuthor": "Praveen",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Malabar Porotta (cropped).jpg"
+  },
+  "Parotta": {
+    "photo": "/menu-photos/south-indian-parotta.jpg",
+    "photoSubject": "South Indian parotta",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Malabar_Porotta_(cropped).jpg",
+    "photoAuthor": "Praveen",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Malabar Porotta (cropped).jpg"
+  },
+  "Chicken tikka masala": {
+    "photo": "/menu-photos/chicken-tikka-masala.jpg",
+    "photoSubject": "Chicken tikka masala",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala_(cropped).jpg",
+    "photoAuthor": "Michael Hays",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Chicken tikka masala (cropped).jpg"
+  },
+  "Korma": {
+    "photo": "/menu-photos/verified-korma.jpg",
+    "photoSubject": "Korma",
+    "photoFile": "File:Vegetable korma (3329167060).jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vegetable_korma_(3329167060).jpg",
+    "photoAuthor": "Karen and Brad Emerson",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Aloo gobhi": {
+    "photo": "/menu-photos/aloo-gobhi.jpg",
+    "photoSubject": "Aloo gobhi",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Aloo_Ghobi.jpg",
+    "photoAuthor": "Sapanabehl",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Aloo Ghobi.jpg"
+  },
+  "Aloo gobi": {
+    "photo": "/menu-photos/aloo-gobhi.jpg",
+    "photoSubject": "Aloo gobhi",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Aloo_Ghobi.jpg",
+    "photoAuthor": "Sapanabehl",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Aloo Ghobi.jpg"
+  },
+  "Biryani": {
+    "photo": "/menu-photos/biryani.jpg",
+    "photoSubject": "Biryani",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg",
+    "photoAuthor": "Mahi Tatavarty",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:\"Hyderabadi Dum Biryani\".jpg"
+  },
+  "Matar paneer": {
+    "photo": "/menu-photos/matar-paneer.jpg",
+    "photoSubject": "Matar paneer",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Matar_paneer_dish.jpg",
+    "photoAuthor": "CNEcija12345",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Matar paneer dish.jpg"
+  },
+  "Palak paneer": {
+    "photo": "/menu-photos/palak-paneer.jpg",
+    "photoSubject": "Palak paneer",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Palakpaneer_Rayagada_Odisha_0009.jpg",
+    "photoAuthor": "Lopanayak",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Palakpaneer Rayagada Odisha 0009.jpg"
+  },
+  "Avial": {
+    "photo": "/menu-photos/avial.jpg",
+    "photoSubject": "Avial",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ayiyal.jpg",
+    "photoAuthor": "Samphotography",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Ayiyal.jpg"
+  },
+  "Shahi paneer": {
+    "photo": "/menu-photos/shahi-paneer.jpg",
+    "photoSubject": "Shahi paneer",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Shahi_panner.jpg",
+    "photoAuthor": "Om shankar singh",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Shahi panner.jpg"
+  },
+  "Aloo mutter": {
+    "photo": "/menu-photos/aloo-mutter.jpg",
+    "photoSubject": "Aloo mutter",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Aloo_Mattar.jpg",
+    "photoAuthor": "Quadell",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "photoFile": "File:Aloo Mattar.jpg"
+  },
+  "Paneer makhani": {
+    "photo": "/menu-photos/paneer-makhani.jpg",
+    "photoSubject": "Paneer makhani",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Paneer_Makhani_Veggie.jpeg",
+    "photoAuthor": "Charvi Kakwani",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Paneer Makhani Veggie.jpeg"
+  },
+  "Kadai paneer": {
+    "photo": "/menu-photos/kadai-paneer.jpg",
+    "photoSubject": "Kadai paneer",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kadai_Paneer-Delhi-12.jpg",
+    "photoAuthor": "Koynadalmia",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Kadai Paneer-Delhi-12.jpg"
+  },
+  "Naan": {
+    "photo": "/menu-photos/naan.jpg",
+    "photoSubject": "Naan",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg",
+    "photoAuthor": "snowpea&bokchoi",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Annapurna Naan.jpg"
+  },
+  "Pilaf": {
+    "photo": "/menu-photos/pilaf.jpg",
+    "photoSubject": "Pilaf",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Afghan_Palo.jpg",
+    "photoAuthor": "Jost Wagner",
+    "photoLicense": "CC BY-SA 1.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+    "photoFile": "File:Afghan Palo.jpg"
+  },
+  "Chana masala": {
+    "photo": "/menu-photos/chana-masala.jpg",
+    "photoSubject": "Chana masala",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chana_masala.jpg",
+    "photoAuthor": "Simon Law (sfllaw) from Montréal, QC, Canada",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Chana masala.jpg"
+  },
+  "Kulcha": {
+    "photo": "/menu-photos/kulcha.jpg",
+    "photoSubject": "Kulcha",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chole_Kulcha_Meal_-_Order_Food_Online_in_Mumbai_(31013272937).jpg",
+    "photoAuthor": "Gaurav Nemade",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Chole Kulcha Meal - Order Food Online in Mumbai (31013272937).jpg"
+  },
+  "Chole bhature": {
+    "photo": "/menu-photos/chole-bhature.jpg",
+    "photoSubject": "Chole bhature",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_from_Nagpur.JPG",
+    "photoAuthor": "Dheerajk88",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Chole Bhature from Nagpur.JPG"
+  },
+  "Dal makhani": {
+    "photo": "/menu-photos/dal-makhani.jpg",
+    "photoSubject": "Dal makhani",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg",
+    "photoAuthor": "Radhikamprabhu82",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Punjabi style Dal Makhani.jpg"
+  },
+  "Rajma": {
+    "photo": "/menu-photos/rajma.jpg",
+    "photoSubject": "Rajma",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Rajma_Masala_(32081557778).jpg",
+    "photoAuthor": "Gaurav Nemade",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Rajma Masala (32081557778).jpg"
+  },
+  "Jeera bhaat": {
+    "photo": "/menu-photos/jeera-bhaat.jpg",
+    "photoSubject": "Jeera bhaat",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jeera-rice.JPG",
+    "photoAuthor": "Sonia Goyal",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Jeera-rice.JPG"
+  },
+  "Jeera rice": {
+    "photo": "/menu-photos/jeera-bhaat.jpg",
+    "photoSubject": "Jeera bhaat",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jeera-rice.JPG",
+    "photoAuthor": "Sonia Goyal",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Jeera-rice.JPG"
+  },
+  "Paratha": {
+    "photo": "/menu-photos/paratha.jpg",
+    "photoSubject": "Paratha",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Triangle_paratha_(cropped).JPG",
+    "photoAuthor": "Nithyasrm",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Triangle paratha (cropped).JPG"
+  },
+  "Dal": {
+    "photo": "/menu-photos/verified-dal.jpg",
+    "photoSubject": "Dal",
+    "photoFile": "File:Dal- tadka.JPG",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dal-_tadka.JPG",
+    "photoAuthor": "Kanikatwl",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Jeera aloo": {
+    "photo": "/menu-photos/jeera-aloo.jpg",
+    "photoSubject": "Jeera aloo",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jeera_aloo_served_with_sprouts_and_dal.jpg",
+    "photoAuthor": "Kanikatwl",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Jeera aloo served with sprouts and dal.jpg"
+  },
+  "Chow mein": {
+    "photo": "/menu-photos/verified-chow-mein.jpg",
+    "photoFile": "File:Noodles with vegetable dish.jpg",
+    "photoSubject": "Chow mein",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Noodles_with_vegetable_dish.jpg",
+    "photoAuthor": "CNEcija12345",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Fried rice": {
+    "photo": "/menu-photos/verified-fried-rice.jpg",
+    "photoSubject": "Fried rice",
+    "photoFile": "File:Vegetable fried rice.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vegetable_fried_rice.jpg",
+    "photoAuthor": "Suman mehmood",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Coffee": {
+    "photo": "/menu-photos/coffee.jpg",
+    "photoSubject": "Coffee",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg",
+    "photoAuthor": "Bex Walton",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Latte and dark coffee.jpg"
+  },
+  "Indian filter coffee": {
+    "photo": "/menu-photos/indian-filter-coffee.jpg",
+    "photoSubject": "Indian filter coffee",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Filter_kaapi.JPG",
+    "photoAuthor": "Vallari.a",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Filter kaapi.JPG"
+  },
+  "Indian Chinese cuisine": {
+    "photo": "/menu-photos/indian-chinese-cuisine.png",
+    "photoSubject": "Indian Chinese cuisine",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ChineseDishLogo.png",
+    "photoAuthor": "Modiified by zh:User:mikepanhuOriginal photo by Theodoranian on zh.wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "photoFile": "File:ChineseDishLogo.png"
+  },
+  "Hakka noodles": {
+    "photo": "/menu-photos/indian-chinese-cuisine.png",
+    "photoSubject": "Indian Chinese cuisine",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ChineseDishLogo.png",
+    "photoAuthor": "Modiified by zh:User:mikepanhuOriginal photo by Theodoranian on zh.wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "photoFile": "File:ChineseDishLogo.png"
+  },
+  "Chilli paneer": {
+    "photo": "/menu-photos/verified-chilli-paneer.jpg",
+    "photoSubject": "Chilli paneer",
+    "photoFile": "File:ChilliPaneer HomeMade Mumbai.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ChilliPaneer_HomeMade_Mumbai.jpg",
+    "photoAuthor": "Shah Naisargi",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Manchow soup": {
+    "photo": "/menu-photos/manchow-soup.jpg",
+    "photoSubject": "Manchow soup",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chicken_Manchow_Soup.jpg",
+    "photoAuthor": "DsouzaSohan",
+    "photoLicense": "CC0",
+    "photoLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "photoFile": "File:Chicken Manchow Soup.jpg"
+  },
+  "Manchurian (dish)": {
+    "photo": "/menu-photos/manchurian-dish-.jpg",
+    "photoSubject": "Manchurian (dish)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chicken_Manchurian_(Hyderabad_Style)_(11960049916).jpg",
+    "photoAuthor": "Abhinaba Basu from Redmond, United States",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Chicken Manchurian (Hyderabad Style) (11960049916).jpg"
+  },
+  "Masala chai": {
+    "photo": "/menu-photos/masala-chai.jpg",
+    "photoSubject": "Masala chai",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chai_In_Sakora.jpg",
+    "photoAuthor": "Dadhichbittu007",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Chai In Sakora.jpg"
+  },
+  "Hot and sour soup": {
+    "photo": "/menu-photos/hot-and-sour-soup.jpg",
+    "photoSubject": "Hot and sour soup",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ping_SJ_hot_%26_sour_soup.JPG",
+    "photoAuthor": "BrokenSphere",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Ping SJ hot & sour soup.JPG"
+  },
+  "Spring roll": {
+    "photo": "/menu-photos/spring-roll.jpg",
+    "photoSubject": "Spring roll",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Spring_Rolls_(3357696061).jpg",
+    "photoAuthor": "Donna Benjamin",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Spring Rolls (3357696061).jpg"
+  },
+  "Tea": {
+    "photo": "/menu-photos/verified-tea.jpg",
+    "photoSubject": "Tea",
+    "photoFile": "File:Black-tea.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Black-tea.jpg",
+    "photoAuthor": "Ultratomio",
+    "photoLicense": "Public domain",
+    "photoLicenseUrl": ""
+  },
+  "Turmeric": {
+    "photo": "/menu-photos/turmeric.jpg",
+    "photoSubject": "Turmeric",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Turmeric_inflorescence.jpg",
+    "photoAuthor": "SKsiddhartthan",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Turmeric inflorescence.jpg"
+  },
+  "Orange juice": {
+    "photo": "/menu-photos/orange-juice.jpg",
+    "photoSubject": "Orange juice",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Orangejuice.jpg",
+    "photoAuthor": "rawpixel.com",
+    "photoLicense": "CC0",
+    "photoLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "photoFile": "File:Orangejuice.jpg"
+  },
+  "Mango": {
+    "photo": "/menu-photos/mango.jpg",
+    "photoSubject": "Mango",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "photoAuthor": "Ivar Leidus",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Mangos - single and halved.jpg"
+  },
+  "Mango juice": {
+    "photo": "/menu-photos/verified-mango-juice.jpg",
+    "photoSubject": "Mango juice",
+    "photoFile": "File:Mango juice.JPG",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mango_juice.JPG",
+    "photoAuthor": "Vyom25",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Green tea": {
+    "photo": "/menu-photos/green-tea.jpg",
+    "photoSubject": "Green tea",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Green_tea_3_appearances.jpg",
+    "photoAuthor": "Alessandro Martini",
+    "photoLicense": "CC0",
+    "photoLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "photoFile": "File:Green tea 3 appearances.jpg"
+  },
+  "Apple juice": {
+    "photo": "/menu-photos/apple-juice.jpg",
+    "photoSubject": "Apple juice",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Apfelsaft_im_Glas.jpg",
+    "photoAuthor": "Verband der deutschen Fruchtsaftindustrie e.V.",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Apfelsaft im Glas.jpg"
+  },
+  "Hot chocolate": {
+    "photo": "/menu-photos/hot-chocolate.jpg",
+    "photoSubject": "Hot chocolate",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:After_The_St._Patrick%27s_Parade_Late_Lunch_@_Lemon,_Dawson_Street,_Dublin,_Rep._Of_Ireland_A_Fine_Tradition!_(6992614913).jpg",
+    "photoAuthor": "|| UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:After The St. Patrick's Parade Late Lunch @ Lemon, Dawson Street, Dublin, Rep. Of Ireland A Fine Tradition! (6992614913).jpg"
+  },
+  "Grape juice": {
+    "photo": "/menu-photos/grape-juice.jpg",
+    "photoSubject": "Grape juice",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Glass_of_grape_juice.jpeg",
+    "photoAuthor": "Oyp",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Glass of grape juice.jpeg"
+  },
+  "Pomegranate juice": {
+    "photo": "/menu-photos/pomegranate-juice.jpg",
+    "photoSubject": "Pomegranate juice",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+    "photoAuthor": "Augustus Binu : flickr",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Pomegranate Juice (2019).jpg"
+  },
+  "Pineapple juice": {
+    "photo": "/menu-photos/pineapple-juice.jpg",
+    "photoSubject": "Pineapple juice",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Batido_de_pi%C3%B1a.jpg",
+    "photoAuthor": "El Mono Español",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Batido de piña.jpg"
+  },
+  "Buttermilk": {
+    "photo": "/menu-photos/buttermilk.jpg",
+    "photoSubject": "Buttermilk",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Buttermilk-(right)-and-Milk-(left).jpg",
+    "photoAuthor": "Ukko-wc",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Buttermilk-(right)-and-Milk-(left).jpg"
+  },
+  "Milkshake": {
+    "photo": "/menu-photos/milkshake.jpg",
+    "photoSubject": "Milkshake",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_(cropped).jpg",
+    "photoAuthor": "Renee Comet (Photographer)",
+    "photoLicense": "Public domain",
+    "photoLicenseUrl": "",
+    "photoFile": "File:Strawberry milk shake (cropped).jpg"
+  },
+  "Lassi": {
+    "photo": "/menu-photos/lassi.jpg",
+    "photoSubject": "Lassi",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Salt_lassi.jpg",
+    "photoAuthor": "Raksanand",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Salt lassi.jpg"
+  },
+  "Lemonade": {
+    "photo": "/menu-photos/lemonade.jpg",
+    "photoSubject": "Lemonade",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lemonade_-_27682817724.jpg",
+    "photoAuthor": "HarshLight",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Lemonade - 27682817724.jpg"
+  },
+  "Chocolate brownie": {
+    "photo": "/menu-photos/chocolate-brownie.jpg",
+    "photoSubject": "Chocolate brownie",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG",
+    "photoAuthor": "Ɱ",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Chocolatebrownie.JPG"
+  },
+  "Fruitcake": {
+    "photo": "/menu-photos/fruitcake.jpg",
+    "photoSubject": "Fruitcake",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bara_Brith_(3320696816).jpg",
+    "photoAuthor": "zingyyellow...! from Wales Cymru UK",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Bara Brith (3320696816).jpg"
+  },
+  "Red velvet cake": {
+    "photo": "/menu-photos/red-velvet-cake.jpg",
+    "photoSubject": "Red velvet cake",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Cake_Waldorf_Astoria.jpg",
+    "photoAuthor": "Hennem08",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Red Velvet Cake Waldorf Astoria.jpg"
+  },
+  "Black Forest gateau": {
+    "photo": "/menu-photos/black-forest-gateau.jpg",
+    "photoSubject": "Black Forest gateau",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg",
+    "photoAuthor": "Mikelo",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Black Forest gateau.jpg"
+  },
+  "Kheer": {
+    "photo": "/menu-photos/kheer.jpg",
+    "photoSubject": "Kheer",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kheer.jpg",
+    "photoAuthor": "stu spivack",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Kheer.jpg"
+  },
+  "Chocolate cake": {
+    "photo": "/menu-photos/chocolate-cake.jpg",
+    "photoSubject": "Chocolate cake",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chocolate_fudge_cake.jpg",
+    "photoAuthor": "Tracy Hunter from Kabul,, Afghanistan",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Chocolate fudge cake.jpg"
+  },
+  "Carrot juice": {
+    "photo": "/menu-photos/carrot-juice.jpg",
+    "photoSubject": "Carrot juice",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:GlassOfJuice_and_carrots.JPG",
+    "photoAuthor": "Salix",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "photoFile": "File:GlassOfJuice and carrots.JPG"
+  },
+  "Ice cream": {
+    "photo": "/menu-photos/ice-cream.jpg",
+    "photoSubject": "Ice cream",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg",
+    "photoAuthor": "Steven Depolo",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Vanilla Ice Cream Cone at Camp Manitoulin.jpg"
+  },
+  "Halva": {
+    "photo": "/menu-photos/halva.jpg",
+    "photoSubject": "Halva",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Orient_sweets_(special_halva)_Samarkand,_Siyab.jpg",
+    "photoAuthor": "Shuhrenataxmedov",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Orient sweets (special halva) Samarkand, Siyab.jpg"
+  },
+  "Kulfi": {
+    "photo": "/menu-photos/kulfi.jpg",
+    "photoSubject": "Kulfi",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Matka_kulfi.jpg",
+    "photoAuthor": "Commoner247",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Matka kulfi.jpg"
+  },
+  "Sundae": {
+    "photo": "/menu-photos/sundae.jpg",
+    "photoSubject": "Sundae",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:StrawberrySundae.jpg",
+    "photoAuthor": "USDA photo by: Ken Hammond",
+    "photoLicense": "Public domain",
+    "photoLicenseUrl": "",
+    "photoFile": "File:StrawberrySundae.jpg"
+  },
+  "Gulab jamun": {
+    "photo": "/menu-photos/gulab-jamun.jpg",
+    "photoSubject": "Gulab jamun",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
+    "photoAuthor": "Sapra5379",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Gulab-jamun-wallpaper-1.jpg"
+  },
+  "Mysore pak": {
+    "photo": "/menu-photos/mysore-pak.jpg",
+    "photoSubject": "Mysore pak",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mysore_pak.jpg",
+    "photoAuthor": "Charles Haynes",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photoFile": "File:Mysore pak.jpg"
+  },
+  "Falooda": {
+    "photo": "/menu-photos/falooda.jpg",
+    "photoSubject": "Falooda",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Faluda.JPG",
+    "photoAuthor": "Randhirreddy at English Wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Faluda.JPG"
+  },
+  "Rasgulla": {
+    "photo": "/menu-photos/rasgulla.jpg",
+    "photoSubject": "Rasgulla",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bengali_Sponge_Roshogolla_in_date_palm_jaggery_syrup.jpg",
+    "photoAuthor": "Prianxi",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Bengali Sponge Roshogolla in date palm jaggery syrup.jpg"
+  },
+  "Ras malai": {
+    "photo": "/menu-photos/ras-malai.jpg",
+    "photoSubject": "Ras malai",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ras_Malai_2.JPG",
+    "photoAuthor": "Shaharbano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Ras Malai 2.JPG"
+  },
+  "Banana split": {
+    "photo": "/menu-photos/banana-split.jpg",
+    "photoSubject": "Banana split",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Banana_split_1.jpg",
+    "photoAuthor": "Edward Allen Lim",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "photoFile": "File:Banana split 1.jpg"
+  },
+  "Kesari bat": {
+    "photo": "/menu-photos/kesari-bat.jpg",
+    "photoSubject": "Kesari bat",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:KEsari_baat.jpg",
+    "photoAuthor": "Xamtra",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:KEsari baat.jpg"
+  },
+  "Jalebi": {
+    "photo": "/menu-photos/jalebi.jpg",
+    "photoSubject": "Jalebi",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg",
+    "photoAuthor": "Gpkp",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoFile": "File:Basavanagudi Kadalekai Parishe (2025) Bangalore (86).jpg"
+  },
+  "Fruit salad": {
+    "photo": "/menu-photos/fruit-salad.jpg",
+    "photoSubject": "Fruit salad",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fruktsallad_(Fruit_salad).jpg",
+    "photoAuthor": "dnm",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoFile": "File:Fruktsallad (Fruit salad).jpg"
+  },
+  "Gajar ka halwa": {
+    "photo": "/menu-photos/verified-gajar-ka-halwa.jpg",
+    "photoFile": "File:Delicious Gajar Ka Halwa.jpg",
+    "photoSubject": "Gajar ka halwa",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Delicious_Gajar_Ka_Halwa.jpg",
+    "photoAuthor": "Sharvarism",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Badam milk": {
+    "photo": "/menu-photos/verified-badam-milk.jpg",
+    "photoSubject": "Badam milk",
+    "photoFile": "File:Badam milk.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Badam_milk.jpg",
+    "photoAuthor": "Thamizhpparithi Maari",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sweet corn soup": {
+    "photo": "/menu-photos/verified-sweet-corn-soup.jpg",
+    "photoSubject": "Sweet corn soup",
+    "photoFile": "File:Veg Sweet Corn Soup1.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Veg_Sweet_Corn_Soup1.jpg",
+    "photoAuthor": "Naithik Shetty",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Breakfast platter": {
+    "photo": "/menu-photos/verified-breakfast-platter.jpg",
+    "photoSubject": "Breakfast platter",
+    "photoFile": "File:Taste with only south indian food.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Taste_with_only_south_indian_food.jpg",
+    "photoAuthor": "Cultural foodie",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}
