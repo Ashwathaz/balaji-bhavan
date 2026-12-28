@@ -4,6 +4,8 @@ import './menu-polish.css';
 import { menu } from './menu.js';
 import { enrichDish } from './dish-details.js';
 import photoCatalog from './photo-catalog.json';
+// Public images must include the repository prefix on GitHub Pages.
+const photoUrl = path => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
 const tabs = document.querySelector('.menu-tabs');
 const panel = document.querySelector('#menu-panel');
 panel.hidden = true;
@@ -49,7 +51,7 @@ function selectGroup(index) {
   group.dishes.forEach(dish => {
     dish = enrichDish(dish);
     const card = document.createElement('article'); card.className = 'dish-card menu-item';
-    if (dish.photo) { const frame=document.createElement('div');frame.className='dish-photo-frame';const img = document.createElement('img'); img.className = 'menu-dish-photo'; img.src = dish.photo; img.alt = dish.photoCaption; img.loading = 'lazy'; img.decoding='async';img.width=640;img.height=480;frame.append(img);const badge=document.createElement('span');badge.className='photo-veg-badge';badge.textContent='● VEG';frame.append(badge);card.append(frame); }
+    if (dish.photo) { const frame=document.createElement('div');frame.className='dish-photo-frame';const img = document.createElement('img'); img.className = 'menu-dish-photo'; img.src = photoUrl(dish.photo); img.alt = dish.photoCaption; img.loading = 'lazy'; img.decoding='async';img.width=640;img.height=480;frame.append(img);const badge=document.createElement('span');badge.className='photo-veg-badge';badge.textContent='● VEG';frame.append(badge);card.append(frame); }
     const copy = document.createElement('div'); copy.className = 'dish-copy';
     const title = document.createElement('h3'); title.textContent = dish.name;
     const estimate = document.createElement('p'); estimate.className='dish-estimate';estimate.textContent=`Est. ${dish.calories} kcal · ${dish.serving}`;
@@ -78,7 +80,7 @@ menu.forEach((category, index) => {
     const photograph = photoCatalog[categorySubjects[index]] || photoCatalog[index === 0 ? 'Masala dosa' : 'Thali'];
     b.className = 'meal-photo-card';
     if(index > 2) b.classList.add('secondary-meal-card');
-    b.innerHTML = `<img src="${photograph.photo}" alt="${photograph.photoSubject}" loading="lazy"><span class="meal-card-label">${category.name}</span><span class="meal-card-prompt">Click for ${label.toLowerCase()} menu ↗</span>`;
+    b.innerHTML = `<img src="${photoUrl(photograph.photo)}" alt="${photograph.photoSubject}" loading="lazy"><span class="meal-card-label">${category.name}</span><span class="meal-card-prompt">Click for ${label.toLowerCase()} menu ↗</span>`;
   } else { b.className = 'extra-category'; }
   b.onclick = () => selectCategory(index);
   b.onkeydown = event => {
@@ -105,7 +107,7 @@ function renderFullMenu(query = '') {
   const content = menu.map(c => {
     const groups = c.groups.map(g => {
       const dishes = g.dishes.filter(d => `${c.name} ${g.name} ${d.name}`.toLowerCase().includes(term));
-      return dishes.length ? `<section class="full-subcategory"><h4>${g.name}</h4><ul>${dishes.map(d => { const info=enrichDish(d); return `<li><button class="full-dish" data-dish="${d.name}"><img src="${info.photo}" alt="${info.photoSubject}; preparation may vary" loading="lazy" width="72" height="72"><span>${d.name}<small>Ingredients & estimated calories ↗</small></span></button></li>`; }).join('')}</ul></section>` : '';
+      return dishes.length ? `<section class="full-subcategory"><h4>${g.name}</h4><ul>${dishes.map(d => { const info=enrichDish(d); return `<li><button class="full-dish" data-dish="${d.name}"><img src="${photoUrl(info.photo)}" alt="${info.photoSubject}; preparation may vary" loading="lazy" width="72" height="72"><span>${d.name}<small>Ingredients & estimated calories ↗</small></span></button></li>`; }).join('')}</ul></section>` : '';
     }).join('');
     return groups ? `<section class="full-category"><h3>${c.name}</h3>${groups}</section>` : '';
   }).join('');
