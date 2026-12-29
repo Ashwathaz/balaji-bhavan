@@ -1,0 +1,228 @@
+/* Filter Coffee Nights — warm light inside the existing photo frames. */
+.hero-visual,
+.story-image {
+  background-color: #281911;
+}
+
+.hero-visual > img {
+  filter: sepia(.1) saturate(1.17) contrast(1.04);
+}
+
+.hero-visual > .hero-paneer {
+  object-position: 58% 40%;
+}
+
+.hero-dosa {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.hero-visual .image-shade {
+  background:
+    radial-gradient(ellipse at 52% 40%, #ffc47e12 10%, #2b11054d 96%),
+    linear-gradient(0deg, #170b06ed, #170b068a 30%, transparent 55%);
+}
+
+.photo-caption, .vertical-note {
+  text-shadow: 0 1px 4px #170b06d9;
+}
+
+.image-shade::after,
+.story-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.image-shade::after {
+  background: url('./grain.svg');
+  opacity: .09;
+}
+
+.story-image > img {
+  filter: sepia(.35) saturate(1.2) brightness(.84);
+  object-position: 50% 40%;
+}
+
+.story-image::before {
+  z-index: 1;
+  background: linear-gradient(#281306ca, transparent 34%, transparent 70%, #210f0638);
+}
+
+.story-image .image-label {
+  z-index: 2;
+}
+
+.menu-tabs .meal-photo-card::after {
+  background:
+    radial-gradient(ellipse at 4% 78%, #1c0d0880, transparent 68%),
+    linear-gradient(transparent 14%, #29130640 37%, #1c0d08ed 100%);
+}
+
+.menu-tabs .secondary-meal-card::after {
+  background: linear-gradient(100deg, #1c0d08df, #1c0d0822 75%), linear-gradient(transparent, #1c0d0855);
+}
+
+#category-3 img {
+  object-position: 50% 34%;
+}
+
+/* Chennai Street Poster — keep the original gallery grid and crop the prints inside it. */
+.gallery-item {
+  box-shadow: 0 0 0 5px var(--paper), 5px 9px 0 #183e3024;
+}
+.gallery-item::after {
+  background: linear-gradient(transparent, #190d07eb);
+}
+
+@media (min-width: 761px) {
+  .gallery-item:nth-child(1) { rotate: -1.3deg }
+  .gallery-item:nth-child(2) { rotate: 1.4deg }
+  .gallery-item:nth-child(3) { rotate: -1deg }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy h1 {
+    animation: lift-in .85s cubic-bezier(.18,.75,.25,1);
+  }
+
+  .hero-paneer {
+    animation: close-up 4.8s ease-out both;
+    translate: 0 calc(var(--travel, 0) * -2%);
+  }
+
+  /* Keep each plate opaque, even when the scroll stops in the middle of the wipe. */
+  .hero-visual {
+    --edge: calc(111% - 113% * var(--travel, 0));
+  }
+
+  .hero-dosa.ready,
+  .hero-dosa.ready + .image-shade::before {
+    transform: scale(calc(1.16 - .14 * var(--travel, 0)));
+  }
+
+  .hero-dosa.ready {
+    visibility: visible;
+    clip-path: polygon(0 var(--edge), 100% calc(var(--edge) - 10%), 100% 100%, 0 100%);
+    opacity: 1;
+    transition: opacity .3s ease-out;
+  }
+
+  .hero-dosa.ready + .image-shade::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--cream);
+    mask-image: linear-gradient(to top, transparent 10%, black 43%);
+    clip-path: polygon(0 var(--edge), 100% calc(var(--edge) - 10%),
+      100% calc(var(--edge) - 10% + 4px), 0 calc(var(--edge) + 4px));
+  }
+
+  .story-image {
+    clip-path: inset(0 0 max(0%, calc(20% - 56% * var(--travel, 1))) round 12px);
+  }
+
+  .story-image > img {
+    transform: translateY(calc(-5% + 10% * var(--travel, .5))) scale(1.12);
+  }
+
+  .coffee-steam {
+    position: absolute;
+    z-index: 1;
+    left: 45%;
+    bottom: calc(83% - 10% * var(--travel, .5));
+    width: 13%;
+    height: 24%;
+    pointer-events: none;
+  }
+
+  .arrived .coffee-steam::before,
+  .arrived .coffee-steam::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('./steam.svg') center / 100% 100% no-repeat;
+    filter: blur(5px);
+    opacity: 0;
+    animation: steam 2.2s ease-out 2;
+  }
+
+  .arrived .coffee-steam::after {
+    left: 65%;
+    width: 80%;
+    animation-delay: .5s;
+    scale: -1 1;
+  }
+
+  main h2.arrived {
+    animation: lift-in .8s cubic-bezier(.18,.75,.25,1);
+  }
+
+  .flavour-strip.arrived > * {
+    animation: slide-in .72s ease-out backwards;
+  }
+  .flavour-strip > :nth-child(n+3) { --delay: .07s }
+  .flavour-strip > :nth-child(n+5) { --delay: .14s }
+  .flavour-strip > :nth-child(n+7) { --delay: .21s }
+
+  .meal-photo-card,
+  .gallery-item {
+    --tilt: -3.5deg;
+  }
+  .meal-photo-card:nth-child(even),
+  .gallery-item:nth-child(even) {
+    --tilt: 3.5deg;
+    --delay: .09s;
+  }
+  .meal-photo-card:nth-child(3),
+  .gallery-item:nth-child(3) {
+    --delay: .18s;
+  }
+
+  :is(.meal-photo-card, .gallery-item).arrived {
+    animation: print-in .78s cubic-bezier(.18,.8,.2,1) backwards;
+  }
+
+  .flavour-strip.arrived > *,
+  :is(.meal-photo-card, .gallery-item).arrived {
+    animation-delay: var(--delay, 0s);
+  }
+
+  .dish-photo-frame img,
+  .photo-dialog[open] img {
+    animation: settle .55s ease-out;
+  }
+
+  .gallery-item {
+    transition: translate .35s, rotate .35s, box-shadow .35s;
+  }
+  .gallery-item:is(:hover, :focus-visible) {
+    translate: 0 -5px;
+    rotate: 0deg;
+    box-shadow: 0 0 0 5px var(--paper), 4px 12px 16px #183e3029;
+  }
+
+  @keyframes lift-in {
+    from { opacity: .5; translate: 0 24px; clip-path: inset(0 0 30%) }
+    to { opacity: 1; translate: 0; clip-path: inset(-10%) }
+  }
+  @keyframes slide-in {
+    from { opacity: .5; translate: min(4vw, 46px) 0 }
+  }
+  @keyframes print-in {
+    from { opacity: .45; translate: 0 44px; rotate: var(--tilt); scale: .95 }
+  }
+  @keyframes close-up {
+    from { scale: 1.04 }
+    to { scale: 1.11 }
+  }
+  @keyframes settle {
+    from { opacity: .6; scale: 1.06 }
+  }
+  @keyframes steam {
+    0% { opacity: 0; transform: translate(0, 18%) scale(.7) }
+    40% { opacity: .52; transform: translate(-12%, -5%) rotate(10deg) }
+    100% { opacity: 0; transform: translate(18%, -70%) scale(1.4) rotate(-12deg) }
+  }
+}
